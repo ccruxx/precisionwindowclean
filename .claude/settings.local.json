@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.precisionwindowclean.com)",
+      "WebSearch",
+      "WebFetch(domain:freshwaterwindowcleaning.com)",
+      "WebFetch(domain:durablew.com)",
+      "WebFetch(domain:daveswindowcleaningokc.com)",
+      "WebFetch(domain:www.greatplainsokc.com)",
+      "WebFetch(domain:www.mrclearwc.com)",
+      "WebFetch(domain:artisanwindowcleaning.com)",
+      "WebFetch(domain:static.wixstatic.com)",
+      "WebFetch(domain:share.google)",
+      "WebFetch(domain:www.google.com)",
+      "Bash(cmd *)",
+      "Bash(powershell *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git reset *)",
+      "Bash(git rm *)"
+    ]
+  }
+}

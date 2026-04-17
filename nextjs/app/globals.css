@@ -1,0 +1,53 @@
+/* ──────────────────────────────────────────────────────────────────
+   Precision Window Cleaning — globals.css
+   Fonts match existing site (Playfair Display / DM Serif / Inter)
+────────────────────────────────────────────────────────────────── */
+
+/* Fonts are loaded via next/font in app/layout.tsx — no @import needed.
+   CSS variables --font-heading / --font-display / --font-body are injected
+   on <html> by the layout and consumed here via Tailwind's font-* utilities. */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --navy:  #1B3A4B;
+    --teal:  #2A8FA8;
+    --amber: #F0A500;
+    --cream: #F7F4EE;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    /* Prevent layout shift from scrollbar appearing */
+    scrollbar-gutter: stable;
+  }
+
+  body {
+    @apply bg-[#0A0A0A] text-white font-body;
+    -webkit-font-smoothing:  antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+  }
+
+  /* Canvas elements should be block by default — avoids 4px ghost gap */
+  canvas {
+    display: block;
+  }
+}
+
+@layer utilities {
+  /* Thin scrollbar for overlay panels */
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255,255,255,.15) transparent;
+  }
+}

@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+nextjs/node_modules/
+
+# Next.js build output
+nextjs/.next/
+nextjs/out/
+
+# Vercel
+.vercel/
+
+# Environment variables — never commit these
+.env
+.env.local
+.env.*.local
+
+# Windows directory junctions — frames are canonical in public/frames/
+# Vercel build command copies them into site/frames/ on Linux
+site/frames/
+nextjs/public/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
